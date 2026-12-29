@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elvion Lighting — Architectural Lighting Catalogue &amp; Project Enquiry</title>
+  <meta name="description" content="Elvion Lighting — Architectural and technical lighting specification catalogue for COB spotlights, track systems, wall lights, surface-mounted LED fixtures, and recessed downlights. Submit a project enquiry." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111113'/%3E%3Crect x='7' y='8' width='18' height='3' fill='%23f3f3f4'/%3E%3Cpath d='M10 13L7.5 24H24.5L22 13H10Z' fill='none' stroke='%23f3f3f4' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#catalog" class="sr-only">Skip to product catalog</a>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Elvion Lighting home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="5" width="16" height="2.4" fill="currentColor"/>
+            <path d="M7 10L4.5 19H19.5L17 10H7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <line x1="9.5" y1="10" x2="14.5" y2="10" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Elvion</span>
+          <span class="brand-sub">Lighting</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#catalog" class="nav-link">Catalogue</a>
+        <a href="#zones" class="nav-link">Applications</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#enquiry" class="nav-link">Enquiry</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light mode" aria-pressed="false">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" style="display:none;" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span class="theme-label">Light</span>
+        </button>
+
+        <button type="button" class="btn btn-primary btn-sm" id="headerShortlistBtn" aria-label="Open enquiry shortlist drawer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
+            <rect x="9" y="3" width="6" height="4" rx="1"/>
+            <path d="M9 12h6M9 16h4"/>
+          </svg>
+          <span class="btn-shortlist-label">Enquiry List</span>
+          <span class="badge-count" id="headerShortlistCount">0</span>
+        </button>
+
+        <button type="button" class="btn btn-icon btn-subtle mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#about">About Elvion</a>
+    <a href="#catalog">Product Catalogue</a>
+    <a href="#zones">Application Zones</a>
+    <a href="#faq">FAQ</a>
+    <a href="#enquiry">Project Enquiry</a>
+  </nav>
+
+  <main id="top">
+    <!-- Full-Bleed Hero Section -->
+    <section class="hero" id="hero" aria-label="Hero introduction">
+      <div class="hero-spotlight" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">
+            <span>Elvion Lighting</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Architectural Specification Catalogue</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>B2B Enquiry</span>
+          </p>
+          <h1 class="hero-title">
+            Light,
+            <span class="muted-line">shaped for</span>
+            architecture.
+          </h1>
+          <p class="hero-desc">
+            Monochrome architectural luminaires engineered for clean ceilings, expressive facades, galleries, and contemporary interiors. Browse specifications, preview beam spreads, shortlist fixtures, and submit a tailored project enquiry.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#catalog" class="btn btn-primary btn-lg">Explore Catalogue</a>
+            <a href="#enquiry" class="btn btn-lg">Start Project Enquiry</a>
+          </div>
+          <div class="hero-hint" aria-hidden="true">
+            <span class="hero-hint-dot"></span>
+            Move cursor across canvas to shift ambient light
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Interactive beam preview stage">
+          <div class="hero-stage-top">
+            <span>Optical Study · Series 01</span>
+            <span class="tabular">Monochrome 2026</span>
+          </div>
+          <div class="hero-stage-svg" id="heroStageSvg"></div>
+          <div class="hero-stage-controls">
+            <div class="hero-beam-switch" role="group" aria-label="Hero preview beam angle">
+              <button type="button" class="hero-beam-btn" data-hero-beam="15°" aria-pressed="false">15°</button>
+              <button type="button" class="hero-beam-btn is-active" data-hero-beam="24°" aria-pressed="true">24°</button>
+              <button type="button" class="hero-beam-btn" data-hero-beam="36°" aria-pressed="false">36°</button>
+            </div>
+            <span class="hero-stage-caption" id="heroStageCaption">24° · Focused Wash</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Jump Links across all 6 Core Lines -->
+      <div class="quick-jump-bar" aria-label="Quick jump to product lines">
+        <div class="container" style="padding-inline:0;">
+          <div class="quick-jump-inner" id="quickJumpBar"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Elvion Lighting Strip -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <div class="section-kicker">About Elvion Lighting</div>
+            <h2 class="section-title" id="about-heading" style="margin-bottom:22px;">
+              Quiet hardware.<br />Measured illumination.
+            </h2>
+            <p>
+              Elvion Lighting curates restrained, specification-grade LED luminaires designed to integrate seamlessly into architectural planes. Rather than selling off-the-shelf retail bundles, we operate an enquiry-first desk supporting architects, interior studios, hospitality teams, and contractors.
+            </p>
+            <p>
+              Every fixture line is available in calibrated wattage ranges, directional optics, and neutral architectural finishes. Final technical datasheets, cut-out profiles, and exterior IP ratings are confirmed against project requirements prior to order.
+            </p>
+          </div>
+          <div class="metrics-grid" aria-label="Catalogue highlights">
+            <div class="metric-cell">
+              <div class="metric-val">06</div>
+              <div class="metric-label">Core architectural lighting lines</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">12</div>
+              <div class="metric-label">Featured catalogue series</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">15°–36°</div>
+              <div class="metric-label">Selectable beam options (per model)</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">7W–30W</div>
+              <div class="metric-label">Suggested architectural wattages</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Product Catalogue -->
+    <section class="section" id="catalog" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Specification Catalogue</div>
+            <h2 class="section-title" id="catalog-heading">Six core fixture lines.</h2>
+          </div>
+          <p class="section-lead">
+            Filter by category, finish, or keyword. Open any luminaire to launch the interactive Beam &amp; Mood Preview, compare specifications side by side, or add fixtures to your project enquiry shortlist.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar" role="search" aria-label="Filter product catalog">
+          <div class="catalog-toolbar-top">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="M21 21l-4.35-4.35"/>
+              </svg>
+              <label for="catalogSearch" class="sr-only">Search fixtures</label>
+              <input
+                type="search"
+                id="catalogSearch"
+                class="search-input"
+                placeholder="Search model, wattage, finish, space..."
+                autocomplete="off"
+              />
+              <button type="button" class="search-clear" id="searchClear" aria-label="Clear search">×</button>
+            </div>
+
+            <div class="toolbar-meta">
+              <label for="finishFilter" class="sr-only">Filter by finish</label>
+              <select id="finishFilter" class="select-control">
+                <option value="all">All Finishes</option>
+                <option value="black">Black</option>
+                <option value="white">White</option>
+                <option value="metallic">Metallic / Silver</option>
+              </select>
+
+              <button type="button" class="btn btn-subtle btn-sm" id="openCompareBtn" style="display:none;">
+                <span id="openCompareLabel">Compare (0)</span>
+              </button>
+
+              <span class="result-count" id="resultCount" aria-live="polite">12 fixtures</span>
+            </div>
+          </div>
+
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Product categories"></div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Application Zones Overview -->
+    <section class="section" id="zones" aria-labelledby="zones-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Application Zones</div>
+            <h2 class="section-title" id="zones-heading">Engineered by environment.</h2>
+          </div>
+          <p class="section-lead">
+            Select an architectural environment to jump directly to recommended luminaire lines suited for that space.
+          </p>
+        </div>
+        <div class="zones-grid" id="zonesGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-layout">
+          <div>
+            <div class="section-kicker">FAQ</div>
+            <h2 class="section-title" id="faq-heading" style="margin-bottom:16px;">Frequently asked.</h2>
+            <p class="section-lead">
+              Key details on our specification enquiry process, model confirmations, finishes, and project support.
+            </p>
+          </div>
+          <div class="faq-list" id="faqList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Enquiry Form Section -->
+    <section class="section" id="enquiry" aria-labelledby="enquiry-heading" style="border-bottom:0;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Project Enquiry</div>
+            <h2 class="section-title" id="enquiry-heading">Submit your brief.</h2>
+          </div>
+          <p class="section-lead">
+            Share project scope, city, and shortlisted fixtures. Our desk reviews your requirements and follows up with model confirmations, photometric notes, and project pricing.
+          </p>
+        </div>
+
+        <div class="enquiry-grid">
+          <div class="enquiry-sidebar">
+            <div class="shortlist-preview-box" aria-label="Auto-populated shortlisted fixtures">
+              <div class="shortlist-preview-header">
+                <h3 class="shortlist-preview-title">Shortlisted Fixtures (<span id="inlineShortlistCount">0 lines</span>)</h3>
+                <button type="button" class="btn btn-subtle btn-sm" id="clearInlineShortlistBtn" style="height:28px;padding:0 10px;font-size:0.74rem;">Clear</button>
+              </div>
+              <div class="shortlist-preview-list" id="inlineShortlist"></div>
+            </div>
+
+            <div class="contact-meta-card">
+              <div class="contact-meta-row">
+                <span class="contact-meta-label">Email</span>
+                <span class="contact-meta-value">enquiries@elvionlighting.example</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="contact-meta-label">Phone</span>
+                <span class="contact-meta-value tabular">+91 (000) 000-0000 (Placeholder)</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="contact-meta-label">Desk</span>
+                <span class="contact-meta-value">Mon–Sat · 09:30–18:30 IST (Specification Support)</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="contact-meta-label">Studio</span>
+                <span class="contact-meta-value">Placeholder Showroom Address · City, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="enquiry-form-card">
+            <form id="enquiryForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label class="form-label" for="enqName">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-input" type="text" id="enqName" name="name" placeholder="Aarav Mehta" required />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="enqCompany">Company / Studio</label>
+                  <input class="form-input" type="text" id="enqCompany" name="company" placeholder="Studio / Architecture Firm" />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="enqEmail">Email Address <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-input" type="email" id="enqEmail" name="email" placeholder="name@studio.com" required />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="enqPhone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-input tabular" type="tel" id="enqPhone" name="phone" placeholder="+91 98000 00000" required />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="enqProjectType">Project Type <span class="req" aria-hidden="true">*</span></label>
+                  <select class="form-select" id="enqProjectType" name="projectType" required>
+                    <option value="">Select project type...</option>
+                    <option value="Residential">Residential</option>
+                    <option value="Retail">Retail</option>
+                    <option value="Hospitality">Hospitality</option>
+                    <option value="Commercial">Commercial</option>
+                    <option value="Facade">Facade</option>
+                  </select>
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="enqCity">City / Location <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-input" type="text" id="enqCity" name="city" placeholder="Mumbai, Bengaluru, Delhi..." required />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label class="form-label" for="enqNotes">Project Notes &amp; Technical Requirements</label>
+                  <textarea class="form-textarea" id="enqNotes" name="notes" placeholder="Mention target timelines, preferred CCT, dimming protocols, ceiling cut-out constraints, or exterior IP requirements..."></textarea>
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-footer-row">
+                  <p class="form-note">
+                    Enquiry only — no online payment or checkout. Final product specifications and IP ratings are confirmed per model.
+                  </p>
+                  <button type="submit" class="btn btn-primary btn-lg" id="submitEnquiryBtn">
+                    Submit Project Enquiry
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Confirmation Summary Card -->
+            <div class="confirmation-card" id="confirmationCard" role="status" aria-live="polite">
+              <div class="confirmation-header">
+                <div>
+                  <span class="section-kicker" style="margin-bottom:4px;">Enquiry Summary Ready</span>
+                  <h3 class="confirmation-title">Thank you — brief prepared.</h3>
+                  <p style="margin:0;font-size:0.86rem;color:var(--muted);">Copy the structured summary below for your records or share it directly with the Elvion desk.</p>
+                </div>
+                <span class="confirmation-ref" id="confRef">ELV-2026-0000</span>
+              </div>
+
+              <dl class="confirmation-summary-grid">
+                <div class="summary-kv">
+                  <dt>Contact</dt>
+                  <dd id="confName">—</dd>
+                </div>
+                <div class="summary-kv">
+                  <dt>Company / Studio</dt>
+                  <dd id="confCompany">—</dd>
+                </div>
+                <div class="summary-kv">
+                  <dt>Email &amp; Phone</dt>
+                  <dd id="confContact">—</dd>
+                </div>
+                <div class="summary-kv">
+                  <dt>Project &amp; Location</dt>
+                  <dd id="confProject">—</dd>
+                </div>
+                <div class="summary-kv" style="grid-column:1 / -1;">
+                  <dt>Notes</dt>
+                  <dd id="confNotes">—</dd>
+                </div>
+              </dl>
+
+              <div class="confirmation-items" id="confItems"></div>
+
+              <div class="confirmation-actions">
+                <button type="button" class="btn btn-primary" id="copySummaryBtn">Copy Summary to Clipboard</button>
+                <button type="button" class="btn btn-subtle" id="newEnquiryBtn">Edit / Start New Enquiry</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Architectural Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:14px;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="5" width="16" height="2.4" fill="currentColor"/>
+                <path d="M7 10L4.5 19H19.5L17 10H7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Elvion</span>
+              <span class="brand-sub">Lighting</span>
+            </span>
+          </div>
+          <p style="margin:0;max-width:36ch;font-size:0.86rem;color:var(--muted);line-height:1.6;">
+            Architectural &amp; technical luminaire enquiry catalogue. Clean monochrome illumination engineered for interiors, retail, hospitality, workspaces, and exterior facades.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Fixture Lines</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog" data-footer-cat="cob-spotlights">COB Spotlights</a></li>
+            <li><a href="#catalog" data-footer-cat="track-lighting">Track Lighting</a></li>
+            <li><a href="#catalog" data-footer-cat="indoor-wall">Indoor Wall Lights</a></li>
+            <li><a href="#catalog" data-footer-cat="outdoor-wall">Outdoor Wall Lights</a></li>
+            <li><a href="#catalog" data-footer-cat="surface-led">Surface-Mounted LED Lights</a></li>
+            <li><a href="#catalog" data-footer-cat="recessed-downlights">Recessed LED Downlights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Elvion</a></li>
+            <li><a href="#zones">Application Zones</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#enquiry">Project Enquiry</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact (Placeholder)</h4>
+          <ul class="footer-links">
+            <li>enquiries@elvionlighting.example</li>
+            <li class="tabular">+91 (000) 000-0000</li>
+            <li>Architectural Desk · India</li>
+            <li>Mon–Sat, 09:30–18:30 IST</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">
+          <strong>Specification Notice:</strong> All illustrative beam previews, wattages, finishes, materials, beam angles (15° / 24° / 36°), and protection ratings—including IP ratings for outdoor wall fixtures—are indicative and subject to model confirmation on the official project quotation and technical datasheet. Placeholder contact details are displayed for demonstration purposes.
+        </p>
+        <div class="footer-legal">
+          <span>© 2026 Elvion Lighting. Enquiry-only architectural catalogue.</span>
+          <span>Neutral Monochrome Edition</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom Project Enquiry Tray -->
+  <aside class="enquiry-tray" id="enquiryTray" aria-label="Project enquiry shortlist bar">
+    <div class="tray-info">
+      <span class="tray-stat" id="trayStats"><strong id="trayShortlistLines">0</strong> lines · <strong id="trayShortlistUnits">0</strong> est. units</span>
+      <button type="button" class="btn" id="trayCompareBtn" style="display:none;">
+        <span id="trayCompareLabel">Compare (0)</span>
+      </button>
+    </div>
+    <div class="tray-actions">
+      <button type="button" class="btn" id="trayOpenDrawerBtn">Review List</button>
+      <button type="button" class="btn btn-tray-solid" id="trayEnquiryBtn">Enquiry Form →</button>
+    </div>
+  </aside>
+
+  <!-- Product Spec & Interactive Beam Preview Modal -->
+  <div class="overlay" id="specModalOverlay" role="dialog" aria-modal="true" aria-labelledby="specModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="specModalTitle">Fixture Specification</h2>
+          <p class="modal-subtitle" id="specModalSubtitle">Model Code</p>
+        </div>
+        <button type="button" class="btn btn-icon btn-subtle" id="closeSpecModal" aria-label="Close specification dialog">×</button>
+      </div>
+      <div class="modal-body" id="specModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Compare Modal -->
+  <div class="overlay" id="compareModalOverlay" role="dialog" aria-modal="true" aria-labelledby="compareModalTitle">
+    <div class="modal-panel" style="max-width:1100px;">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="compareModalTitle">Compare Fixtures</h2>
+          <p class="modal-subtitle">Side-by-side specification overview (up to 4 models)</p>
+        </div>
+        <button type="button" class="btn btn-icon btn-subtle" id="closeCompareModal" aria-label="Close comparison dialog">×</button>
+      </div>
+      <div class="modal-body" id="compareModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Enquiry Shortlist Slide-Over Drawer -->
+  <div class="overlay overlay-drawer" id="shortlistDrawerOverlay" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-panel">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="drawerTitle">Enquiry Shortlist</h2>
+          <p class="modal-subtitle">Adjust estimated quantities before submitting</p>
+        </div>
+        <button type="button" class="btn btn-icon btn-subtle" id="closeShortlistDrawer" aria-label="Close enquiry shortlist drawer">×</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-footer" id="drawerFooter"></div>
+    </div>
+  </div>
+
+  <!-- Monochrome Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/illustrations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
